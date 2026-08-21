@@ -1,6 +1,6 @@
 name: frmv
 description: Form Validator
-version: 0.0.2
+version: 0.0.3
 repository: https://github.com/huanguan1978/frmv
 
 topics:
@@ -10,15 +10,15 @@ topics:
   - validation-form
 
 environment:
-  sdk: ^3.2.1
+  sdk: '>=3.5.0 <4.0.0'
 
 # Add regular dependencies here.
 dependencies:
   formz: ^0.8.0
   intl: ^0.20.2
-  intl_translation: ^0.20.1
-  string_validator: ^1.1.0
+  intl_translation: ^0.21.0
+  string_validator: ^1.2.0
 
 dev_dependencies:
-  lints: ^5.1.1
+  lints: ^6.1.0
   test: ^1.24.0
