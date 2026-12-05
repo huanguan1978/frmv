@@ -1,0 +1,15 @@
+{
+  "@@locale": "ru_RU",
+
+  "input_error_invalid": "Недопустимое введённое значение.",
+  "input_error_empty": "Это поле обязательно.",
+  "input_error_none": "Нет ошибки.",
+  "input_error_maxlength": "Введённое значение превышает максимальную длину в {maxlength} символов.",
+  "input_error_minlength": "Введённое значение короче минимальной длины в {minlength} символов.",
+  "input_error_maxnum": "Значение должно быть не более {maxnum}.",
+  "input_error_minnum": "Значение должно быть не менее {minnum}.",
+  "input_error_datalist": "Значение должно быть одним из допустимых: {datalist}.",
+  "input_error_jsonkey": "В JSON-вводе отсутствуют обязательные ключи: {jsonkey}.",
+  "input_error_pattern": "Значение не соответствует требуемому шаблону.",
+  "input_error_validation": "Значение не прошло пользовательскую проверку."
+}

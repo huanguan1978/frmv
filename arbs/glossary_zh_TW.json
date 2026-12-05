@@ -1,0 +1,17 @@
+{
+  "locale": "zh_TW",
+  "terms": {
+    "input": "輸入",
+    "field": "欄位",
+    "required": "必填",
+    "maximum length": "最大長度",
+    "minimum length": "最小長度",
+    "characters": "字元",
+    "allowed values": "允許的值",
+    "required keys": "必要的鍵名",
+    "pattern": "模式",
+    "custom validation": "自訂驗證"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Traditional Chinese, Taiwan vocabulary (欄位/字元/自訂)", "Full-width punctuation ，。：", "Placeholders {xx} stay untouched"]
+}

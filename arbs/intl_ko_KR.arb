@@ -1,0 +1,15 @@
+{
+  "@@locale": "ko_KR",
+
+  "input_error_invalid": "입력값이 유효하지 않습니다.",
+  "input_error_empty": "이 필드는 필수입니다.",
+  "input_error_none": "오류가 없습니다.",
+  "input_error_maxlength": "입력이 최대 길이 {maxlength}자를 초과했습니다.",
+  "input_error_minlength": "입력이 최소 길이 {minlength}자에 미달했습니다.",
+  "input_error_maxnum": "입력은 {maxnum} 이하여야 합니다.",
+  "input_error_minnum": "입력은 {minnum} 이상이어야 합니다.",
+  "input_error_datalist": "입력은 허용된 값 중 하나여야 합니다: {datalist}.",
+  "input_error_jsonkey": "JSON 입력에 필수 키가 없습니다: {jsonkey}.",
+  "input_error_pattern": "입력이 필요한 패턴과 일치하지 않습니다.",
+  "input_error_validation": "입력이 사용자 지정 유효성 검사에 실패했습니다."
+}

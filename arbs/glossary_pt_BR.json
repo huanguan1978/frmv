@@ -1,0 +1,17 @@
+{
+  "locale": "pt_BR",
+  "terms": {
+    "input": "valor inserido",
+    "field": "campo",
+    "required": "obrigatório",
+    "maximum length": "comprimento máximo",
+    "minimum length": "comprimento mínimo",
+    "characters": "caracteres",
+    "allowed values": "valores permitidos",
+    "required keys": "chaves obrigatórias",
+    "pattern": "padrão",
+    "custom validation": "validação personalizada"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Brazilian vocabulary and spelling (1990 orthographic agreement)", "Sentence case with trailing period", "Placeholders {xx} stay untouched"]
+}

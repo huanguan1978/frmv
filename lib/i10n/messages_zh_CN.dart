@@ -2,7 +2,7 @@
 // This is a library that provides messages for a zh_CN locale. All the
 // messages from the main program should be duplicated here with the same
 // function name.
-
+// @dart=2.12
 // Ignore issues from commonly used lints in this file.
 // ignore_for_file:unnecessary_brace_in_string_interps
 // ignore_for_file:prefer_single_quotes,comment_references, directives_ordering
@@ -20,67 +20,35 @@ class MessageLookup extends MessageLookupByLibrary {
   @override
   String get localeName => 'zh_CN';
 
-  static m0(intlInputTypeName, datalists) =>
-      "${intlInputTypeName} 错误信息:可选数据列表(${datalists})";
+  static m0(datalist) => "输入必须是以下允许的值之一：${datalist}。";
 
-  static m1(intlInputTypeName) => "${intlInputTypeName} 错误信息:数据为空";
+  static m1(jsonkey) => "JSON 输入缺少必要的键名：${jsonkey}。";
 
-  static m2(intlInputTypeName) => "${intlInputTypeName} 错误信息:无效数据";
+  static m2(maxlength) => "输入超过最大长度 ${maxlength} 个字符。";
 
-  static m3(intlInputTypeName, jsonkeys) =>
-      "${intlInputTypeName} 错误信息:必需存在JsonKey鍵名清单(${jsonkeys})";
+  static m3(maxnum) => "输入不得超过 ${maxnum}。";
 
-  static m4(intlInputTypeName, maxlength) =>
-      "${intlInputTypeName} 错误信息:文本限长最长(${maxlength})";
+  static m4(minlength) => "输入短于最小长度 ${minlength} 个字符。";
 
-  static m5(intlInputTypeName, maxnum) =>
-      "${intlInputTypeName} 错误信息:数字区间最大(${maxnum})";
-
-  static m6(intlInputTypeName, minlength) =>
-      "${intlInputTypeName} 错误信息:文本限长最短(${minlength})";
-
-  static m7(intlInputTypeName, minnum) =>
-      "${intlInputTypeName} 错误信息:数字区间最小(${minnum})";
-
-  static m8(intlInputTypeName) => "${intlInputTypeName} 错误信息:数据NULL";
-
-  static m9(intlInputTypeName) => "${intlInputTypeName} 错误信息:正则表达式不匹配";
-
-  static m10(intlInputTypeName) => "${intlInputTypeName} 错误信息:函数校验不通过";
-
-  static m11(inputTypeName) => Intl.select(inputTypeName, {
-        'text': '文本输入',
-        'password': '密码输入',
-        'email': '电子邮箱输入',
-        'url': '网址输入',
-        'tel': '电话号码输入',
-        'boolean': '布尔输入',
-        'integer': '整数输入',
-        'float': '小数输入',
-        'float2dp': '保留两位小数输入',
-        'float4dp': '保留四位小数输入',
-        'date': '日期输入',
-        'time': '时间输入',
-        'datetime': '日期时间输入',
-        'other': '其他输入',
-      });
+  static m5(minnum) => "输入不得少于 ${minnum}。";
 
   @override
   final Map<String, dynamic> messages =
       _notInlinedMessages(_notInlinedMessages);
 
-  static Map<String, dynamic> _notInlinedMessages(_) => {
-        'intlInputTextErrorDataList': m0,
-        'intlInputTextErrorEmpty': m1,
-        'intlInputTextErrorInvalid': m2,
-        'intlInputTextErrorJsonKey': m3,
-        'intlInputTextErrorMaxLength': m4,
-        'intlInputTextErrorMaxNum': m5,
-        'intlInputTextErrorMinLength': m6,
-        'intlInputTextErrorMinNum': m7,
-        'intlInputTextErrorNone': m8,
-        'intlInputTextErrorPattern': m9,
-        'intlInputTextErrorValidation': m10,
-        'intlInputTypeName': m11
+  static Map<String, dynamic> _notInlinedMessages(Object? _) => {
+        'input_error_datalist': m0,
+        'input_error_empty': MessageLookupByLibrary.simpleMessage('此字段为必填。'),
+        'input_error_invalid': MessageLookupByLibrary.simpleMessage('输入值无效。'),
+        'input_error_jsonkey': m1,
+        'input_error_maxlength': m2,
+        'input_error_maxnum': m3,
+        'input_error_minlength': m4,
+        'input_error_minnum': m5,
+        'input_error_none': MessageLookupByLibrary.simpleMessage('无错误。'),
+        'input_error_pattern':
+            MessageLookupByLibrary.simpleMessage('输入不符合所需的模式。'),
+        'input_error_validation':
+            MessageLookupByLibrary.simpleMessage('输入未通过自定义验证。')
       };
 }

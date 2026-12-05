@@ -2,7 +2,7 @@
 // This is a library that provides messages for a en_US locale. All the
 // messages from the main program should be duplicated here with the same
 // function name.
-
+// @dart=2.12
 // Ignore issues from commonly used lints in this file.
 // ignore_for_file:unnecessary_brace_in_string_interps
 // ignore_for_file:prefer_single_quotes,comment_references, directives_ordering
@@ -20,68 +20,40 @@ class MessageLookup extends MessageLookupByLibrary {
   @override
   String get localeName => 'en_US';
 
-  static m0(intlInputTypeName, datalists) =>
-      "${intlInputTypeName} err:indatalist(${datalists})";
+  static m0(datalist) =>
+      "Input must be one of the allowed values: ${datalist}.";
 
-  static m1(intlInputTypeName) => "${intlInputTypeName} err:Empty";
+  static m1(jsonkey) => "JSON input is missing the required keys: ${jsonkey}.";
 
-  static m2(intlInputTypeName) => "${intlInputTypeName} err:Invalid";
+  static m2(maxlength) =>
+      "Input exceeds the maximum length of ${maxlength} characters.";
 
-  static m3(intlInputTypeName, jsonkeys) =>
-      "${intlInputTypeName} err:injsonkey(${jsonkeys})";
+  static m3(maxnum) => "Input must be at most ${maxnum}.";
 
-  static m4(intlInputTypeName, maxlength) =>
-      "${intlInputTypeName} err:maxlength(${maxlength})";
+  static m4(minlength) =>
+      "Input is shorter than the minimum length of ${minlength} characters.";
 
-  static m5(intlInputTypeName, maxnum) =>
-      "${intlInputTypeName} err:maxnum(${maxnum})";
-
-  static m6(intlInputTypeName, minlength) =>
-      "${intlInputTypeName} err:minlength(${minlength})";
-
-  static m7(intlInputTypeName, minnum) =>
-      "${intlInputTypeName} err:minnum(${minnum})";
-
-  static m8(intlInputTypeName) => "${intlInputTypeName} err:None";
-
-  static m9(intlInputTypeName) => "${intlInputTypeName} err:pattern not match";
-
-  static m10(intlInputTypeName) =>
-      "${intlInputTypeName} err:validation failure";
-
-  static m11(inputTypeName) => Intl.select(inputTypeName, {
-        'text': 'input text',
-        'password': 'input password',
-        'email': 'input email',
-        'url': 'input url',
-        'tel': 'input tel',
-        'boolean': 'input boolean',
-        'integer': 'input integer',
-        'float': 'input float',
-        'float2dp': 'input Two Decimal Places',
-        'float4dp': 'input Four Decimal Places',
-        'date': 'input date',
-        'time': 'input time',
-        'datetime': 'input datetime',
-        'other': 'input other',
-      });
+  static m5(minnum) => "Input must be at least ${minnum}.";
 
   @override
   final Map<String, dynamic> messages =
       _notInlinedMessages(_notInlinedMessages);
 
-  static Map<String, dynamic> _notInlinedMessages(_) => {
-        'intlInputTextErrorDataList': m0,
-        'intlInputTextErrorEmpty': m1,
-        'intlInputTextErrorInvalid': m2,
-        'intlInputTextErrorJsonKey': m3,
-        'intlInputTextErrorMaxLength': m4,
-        'intlInputTextErrorMaxNum': m5,
-        'intlInputTextErrorMinLength': m6,
-        'intlInputTextErrorMinNum': m7,
-        'intlInputTextErrorNone': m8,
-        'intlInputTextErrorPattern': m9,
-        'intlInputTextErrorValidation': m10,
-        'intlInputTypeName': m11
+  static Map<String, dynamic> _notInlinedMessages(Object? _) => {
+        'input_error_datalist': m0,
+        'input_error_empty':
+            MessageLookupByLibrary.simpleMessage('This field is required.'),
+        'input_error_invalid':
+            MessageLookupByLibrary.simpleMessage('Invalid input value.'),
+        'input_error_jsonkey': m1,
+        'input_error_maxlength': m2,
+        'input_error_maxnum': m3,
+        'input_error_minlength': m4,
+        'input_error_minnum': m5,
+        'input_error_none': MessageLookupByLibrary.simpleMessage('No error.'),
+        'input_error_pattern': MessageLookupByLibrary.simpleMessage(
+            'Input does not match the required pattern.'),
+        'input_error_validation': MessageLookupByLibrary.simpleMessage(
+            'Input failed the custom validation.')
       };
 }

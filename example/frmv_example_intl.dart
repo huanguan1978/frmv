@@ -13,8 +13,14 @@ void exampleInputBoolean11() {
   print(inputBoolean.displayError);
   print(inputBoolean.displayError?.text(inputText));
 
-  InputTextError inputError = inputBoolean.displayError as InputTextError;
-  print(inputError.intlInputTextError(inputText));
+  InputError inputError = inputBoolean.displayError as InputError;
+  print(inputError.intl(inputText));
+
+  // server-side per-connection language: resolve in an explicit locale
+  print(inputError.intlLocale(inputText, 'zh_CN'));
+  print(inputError.intlLocale(inputText, 'en_US'));
+  // never-loaded locale falls back to the English default template
+  print(inputError.intlLocale(inputText, 'fr_FR'));
 }
 
 void mainExampleInputBoolean() {
@@ -22,10 +28,10 @@ void mainExampleInputBoolean() {
   exampleInputBoolean11();
 }
 
-void main() {
+void main() async {
   Intl.defaultLocale = 'zh_CN';
-  initializeMessages(Intl.defaultLocale).then((intl) {
-    mainExampleInputBoolean();
-  });
+  MessageBridge.loader = initializeMessages;
+  await MessageBridge.preload(['zh_CN', 'en_US']);
+  ME.init(FormMessageProvider(Intl.defaultLocale));
   mainExampleInputBoolean();
 }

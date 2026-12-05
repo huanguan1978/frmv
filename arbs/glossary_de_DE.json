@@ -1,0 +1,17 @@
+{
+  "locale": "de_DE",
+  "terms": {
+    "input": "Eingabe",
+    "field": "Feld",
+    "required": "erforderlich",
+    "maximum length": "maximale Länge",
+    "minimum length": "minimale Länge",
+    "characters": "Zeichen",
+    "allowed values": "zulässige Werte",
+    "required keys": "erforderliche Schlüssel",
+    "pattern": "Muster",
+    "custom validation": "benutzerdefinierte Validierung"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Impersonal phrasing, no direct address (Sie/du avoided)", "Sentence case with trailing period", "Placeholders {xx} stay untouched"]
+}

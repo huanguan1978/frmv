@@ -89,8 +89,8 @@ void exampleInputBoolean11() {
   print(inputBoolean.displayError);
   print(inputBoolean.displayError?.text(inputText));
 
-  InputTextError inputError = inputBoolean.displayError as InputTextError;
-  print(inputError.intlInputTextError(inputText));
+  InputError inputError = inputBoolean.displayError as InputError;
+  print(inputError.intl(inputText));
 }
 
 void exampleInputBoolean12() {
@@ -123,8 +123,8 @@ void exampleInputInt6Code10() {
   print(inputInt6Code.displayError);
   print(inputInt6Code.displayError?.text(inputText));
   if (inputInt6Code.isNotValid) {
-    InputTextError inputError = inputInt6Code.displayError as InputTextError;
-    print(inputError.intlInputTextError(inputText));
+    InputError inputError = inputInt6Code.displayError as InputError;
+    print(inputError.intl(inputText));
   }
 }
 
@@ -137,8 +137,8 @@ void exampleInputInt6Code11() {
   print(inputInt6Code.displayError);
   print(inputInt6Code.displayError?.text(inputText));
 
-  InputTextError inputError = inputInt6Code.displayError as InputTextError;
-  print(inputError.intlInputTextError(inputText));
+  InputError inputError = inputInt6Code.displayError as InputError;
+  print(inputError.intl(inputText));
 }
 
 void exampleInputTinyText10() {

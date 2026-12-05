@@ -1,0 +1,17 @@
+{
+  "locale": "ru_RU",
+  "terms": {
+    "input": "введённое значение",
+    "field": "поле",
+    "required": "обязательно",
+    "maximum length": "максимальная длина",
+    "minimum length": "минимальная длина",
+    "characters": "символов",
+    "allowed values": "допустимые значения",
+    "required keys": "обязательные ключи",
+    "pattern": "шаблон",
+    "custom validation": "пользовательская проверка"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Impersonal phrasing (no direct address)", "Ё preserved in ё-words (введённое)", "Sentence case with trailing period"]
+}

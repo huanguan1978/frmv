@@ -1,0 +1,17 @@
+{
+  "locale": "ja_JP",
+  "terms": {
+    "input": "入力",
+    "field": "項目",
+    "required": "必須",
+    "maximum length": "最大長",
+    "minimum length": "最小長",
+    "characters": "文字",
+    "allowed values": "許可された値",
+    "required keys": "必須キー",
+    "pattern": "パターン",
+    "custom validation": "カスタム検証"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["です・ます調 (polite form)", "Trailing 。", "Placeholders {xx} stay untouched"]
+}

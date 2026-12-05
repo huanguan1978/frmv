@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:frmv/frmv.dart';
+import 'package:frmv/formz.dart' as formz;
 
 bool emailInput1() {
   final pattern = r'^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$';
@@ -57,7 +58,7 @@ bool emailInput4() {
 bool formSubmit() {
   final submitData = {'email': 'abc@example.com', 'password': 'aB@12345'};
 
-  Map<String, FormzInput> inputValidator = {};
+  Map<String, formz.FormzInput> inputValidator = {};
   if (submitData case {'email': String email_, 'password': String password_}) {
     inputValidator['email'] = EmailInput.dirty(InputText(email_));
     inputValidator['password'] = PasswordInput.dirty(InputText(password_));

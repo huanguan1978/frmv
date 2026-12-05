@@ -1,0 +1,867 @@
+{
+  "generator": "basic_message:gen_msg_analyzer",
+  "definitionFile": "lib/message/definition.dart",
+  "messageCount": 11,
+  "callSiteCount": 123,
+  "messages": [
+    {
+      "code": 10200,
+      "key": "input_error_invalid",
+      "member": "invalid",
+      "msg": "Invalid input value.",
+      "desc": "Input value does not match its declared input type.",
+      "callSites": [
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 89,
+          "context": "return InputError.invalid;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 111,
+          "context": "return InputError.invalid;",
+          "owner": "InputText.validity"
+        }
+      ]
+    },
+    {
+      "code": 10201,
+      "key": "input_error_empty",
+      "member": "empty",
+      "msg": "This field is required.",
+      "desc": "A required field was left empty.",
+      "callSites": [
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 71,
+          "context": "return InputError.empty;",
+          "owner": "InputText.validity"
+        }
+      ]
+    },
+    {
+      "code": 10202,
+      "key": "input_error_none",
+      "member": "none",
+      "msg": "No error.",
+      "desc": "No error detected; placeholder for the no-error state.",
+      "callSites": [
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 68,
+          "context": "return InputError.none;",
+          "owner": "InputText.validity"
+        }
+      ]
+    },
+    {
+      "code": 10203,
+      "key": "input_error_maxlength",
+      "member": "maxlength",
+      "msg": "Input exceeds the maximum length of {maxlength} characters.",
+      "desc": "Input is longer than the allowed maximum; {maxlength} is the maximum number of characters.",
+      "paramExamples": {
+        "maxlength": 10
+      },
+      "callSites": [
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 8,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail);",
+          "owner": "inputEmailRule1"
+        },
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 20,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail);",
+          "owner": "inputEmailRule2"
+        },
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 28,
+          "owner": "MessageLookup.m2"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 28,
+          "owner": "MessageLookup.m2"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 75,
+          "context": "if (maxlength case int maxlength_) {\n    if (text.length > maxlength_) {\n      return InputError.maxlength;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 77,
+          "context": "return InputError.maxlength;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 156,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 156,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 12,
+          "context": "value.maxlength = 255;",
+          "owner": "TinyTextInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 26,
+          "context": "value.maxlength = 65535;",
+          "owner": "TextInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 40,
+          "context": "value.maxlength = 16777215;",
+          "owner": "MediumTextInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 54,
+          "context": "value.maxlength = 4294967295;",
+          "owner": "LongTextInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 68,
+          "context": "value.maxlength = 3;",
+          "owner": "TinyIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 85,
+          "context": "value.maxlength = 5;",
+          "owner": "SmallIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 102,
+          "context": "value.maxlength = 8;",
+          "owner": "MediumIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 119,
+          "context": "value.maxlength = 10;",
+          "owner": "IntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 136,
+          "context": "value.maxlength = 16;",
+          "owner": "BigIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 154,
+          "context": "value.maxlength = 65535;",
+          "owner": "JsonPairInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 168,
+          "context": "value.maxlength = 16777215;",
+          "owner": "MediumJsonPairInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 182,
+          "context": "value.maxlength = 255;",
+          "owner": "EmailInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 196,
+          "context": "if (value.maxlength.runtimeType == Null) {\n    value.maxlength = 255;\n  }",
+          "owner": "PasswordInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 197,
+          "context": "value.maxlength = 255;",
+          "owner": "PasswordInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 218,
+          "context": "value.maxlength = 65535;",
+          "owner": "UrlInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 252,
+          "context": "if (value.maxlength.runtimeType == Null) {\n    value.maxlength = 6;\n  }",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 253,
+          "context": "value.maxlength = 6;",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 278,
+          "context": "value.maxlength = 10;",
+          "owner": "TimeStamp10Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 295,
+          "context": "value.maxlength = 13;",
+          "owner": "TimeStamp13Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 312,
+          "context": "value.maxlength = 16;",
+          "owner": "TimeStamp16Input.validator"
+        }
+      ]
+    },
+    {
+      "code": 10204,
+      "key": "input_error_minlength",
+      "member": "minlength",
+      "msg": "Input is shorter than the minimum length of {minlength} characters.",
+      "desc": "Input is shorter than the required minimum; {minlength} is the minimum number of characters.",
+      "paramExamples": {
+        "minlength": 3
+      },
+      "callSites": [
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 8,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail);",
+          "owner": "inputEmailRule1"
+        },
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 20,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail);",
+          "owner": "inputEmailRule2"
+        },
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 32,
+          "owner": "MessageLookup.m4"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 32,
+          "owner": "MessageLookup.m4"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 80,
+          "context": "if (minlength case int minlength_) {\n    if (text.length < minlength_) {\n      return InputError.minlength;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 82,
+          "context": "return InputError.minlength;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 157,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 157,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 69,
+          "context": "value.minlength = 1;",
+          "owner": "TinyIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 86,
+          "context": "value.minlength = 1;",
+          "owner": "SmallIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 103,
+          "context": "value.minlength = 1;",
+          "owner": "MediumIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 120,
+          "context": "value.minlength = 1;",
+          "owner": "IntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 137,
+          "context": "value.minlength = 1;",
+          "owner": "BigIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 199,
+          "context": "if (value.minlength.runtimeType == Null) {\n    value.minlength = 6;\n  }",
+          "owner": "PasswordInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 200,
+          "context": "value.minlength = 6;",
+          "owner": "PasswordInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 217,
+          "context": "value.minlength = 8;",
+          "owner": "UrlInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 255,
+          "context": "if (value.minlength.runtimeType == Null) {\n    value.minlength = 6;\n  }",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 256,
+          "context": "value.minlength = 6;",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 279,
+          "context": "value.minlength = 10;",
+          "owner": "TimeStamp10Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 296,
+          "context": "value.minlength = 13;",
+          "owner": "TimeStamp13Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 313,
+          "context": "value.minlength = 16;",
+          "owner": "TimeStamp16Input.validator"
+        }
+      ]
+    },
+    {
+      "code": 10205,
+      "key": "input_error_maxnum",
+      "member": "maxnum",
+      "msg": "Input must be at most {maxnum}.",
+      "desc": "Numeric input is greater than the allowed maximum; {maxnum} is the maximum value.",
+      "paramExamples": {
+        "maxnum": 100
+      },
+      "callSites": [
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 30,
+          "owner": "MessageLookup.m3"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 30,
+          "owner": "MessageLookup.m3"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 114,
+          "context": "if (maxnum.runtimeType != Null && (sv_.toInt(text) > maxnum!)) {\n    return InputError.maxnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 114,
+          "context": "if (maxnum.runtimeType != Null && (sv_.toInt(text) > maxnum!)) {\n    return InputError.maxnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 115,
+          "context": "return InputError.maxnum;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 122,
+          "context": "if (maxnum.runtimeType != Null && (sv_.toFloat(text) > maxnum!)) {\n    return InputError.maxnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 122,
+          "context": "if (maxnum.runtimeType != Null && (sv_.toFloat(text) > maxnum!)) {\n    return InputError.maxnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 123,
+          "context": "return InputError.maxnum;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 158,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 158,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 70,
+          "context": "value.maxnum = 255;",
+          "owner": "TinyIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 87,
+          "context": "value.maxnum = 65536;",
+          "owner": "SmallIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 104,
+          "context": "value.maxnum = 16777215;",
+          "owner": "MediumIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 121,
+          "context": "value.maxnum = 4294967295;",
+          "owner": "IntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 139,
+          "context": "value.maxnum = 9007199254740992;",
+          "owner": "BigIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 258,
+          "context": "if (value.maxnum.runtimeType == Null) {\n    value.maxnum = 999999;\n  }",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 259,
+          "context": "value.maxnum = 999999;",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 280,
+          "context": "value.maxnum = 2147483647;",
+          "owner": "TimeStamp10Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 297,
+          "context": "value.maxnum = 9999999999999;",
+          "owner": "TimeStamp13Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 314,
+          "context": "value.maxnum = 9007199254740992;",
+          "owner": "TimeStamp16Input.validator"
+        }
+      ]
+    },
+    {
+      "code": 10206,
+      "key": "input_error_minnum",
+      "member": "minnum",
+      "msg": "Input must be at least {minnum}.",
+      "desc": "Numeric input is less than the required minimum; {minnum} is the minimum value.",
+      "paramExamples": {
+        "minnum": 1
+      },
+      "callSites": [
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 34,
+          "owner": "MessageLookup.m5"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 34,
+          "owner": "MessageLookup.m5"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 117,
+          "context": "if (minnum.runtimeType != Null && (sv_.toInt(text) < minnum!)) {\n    return InputError.minnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 117,
+          "context": "if (minnum.runtimeType != Null && (sv_.toInt(text) < minnum!)) {\n    return InputError.minnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 118,
+          "context": "return InputError.minnum;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 125,
+          "context": "if (minnum.runtimeType != Null && (sv_.toFloat(text) < minnum!)) {\n    return InputError.minnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 125,
+          "context": "if (minnum.runtimeType != Null && (sv_.toFloat(text) < minnum!)) {\n    return InputError.minnum;\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 126,
+          "context": "return InputError.minnum;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 159,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 159,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 71,
+          "context": "value.minnum = 0;",
+          "owner": "TinyIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 88,
+          "context": "value.minnum = 0;",
+          "owner": "SmallIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 105,
+          "context": "value.minnum = 0;",
+          "owner": "MediumIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 122,
+          "context": "value.minnum = 0;",
+          "owner": "IntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 140,
+          "context": "value.minnum = 0;",
+          "owner": "BigIntInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 261,
+          "context": "if (value.minnum.runtimeType == Null) {\n    value.minnum = 1;\n  }",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 262,
+          "context": "value.minnum = 1;",
+          "owner": "Int6CodeInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 281,
+          "context": "value.minnum = 0;",
+          "owner": "TimeStamp10Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 298,
+          "context": "value.minnum = 0;",
+          "owner": "TimeStamp13Input.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 315,
+          "context": "value.minnum = 0;",
+          "owner": "TimeStamp16Input.validator"
+        }
+      ]
+    },
+    {
+      "code": 10207,
+      "key": "input_error_datalist",
+      "member": "datalist",
+      "msg": "Input must be one of the allowed values: {datalist}.",
+      "desc": "Input value is not one of the allowed options; {datalist} is the comma-joined list of allowed values.",
+      "paramExamples": {
+        "datalist": "option1, option2"
+      },
+      "callSites": [
+        {
+          "file": "example/frmv_example.dart",
+          "line": 49,
+          "call": "InputText(email, datalist: whitelist)",
+          "context": "final inputText = InputText(email, datalist: whitelist);",
+          "owner": "emailInput4"
+        },
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 147,
+          "call": "InputText(textAction, datalist: ['signin', 'signup', 'forgot'])",
+          "context": "final tinyTextInput = TinyTextInput.dirty(\n  InputText(textAction, datalist: ['signin', 'signup', 'forgot']));",
+          "owner": "exampleInputTinyText10"
+        },
+        {
+          "file": "example/frmv_example_validator.dart",
+          "line": 50,
+          "call": "InputText(action_, datalist: actions)",
+          "context": "inputValidator['action'] =\n  TinyTextInput.dirty(InputText(action_, datalist: actions));",
+          "owner": "mainExampleFormValidator3"
+        },
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 24,
+          "owner": "MessageLookup.m0"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 24,
+          "owner": "MessageLookup.m0"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 131,
+          "context": "if (datalist case List<String> datalist_) {\n    if (datalist_.isNotEmpty && !datalist_.contains(text)) {\n      return InputError.datalist;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 133,
+          "context": "return InputError.datalist;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 160,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 160,
+          "call": "input.datalist?.join(',')",
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 233,
+          "context": "value.datalist = [\n    '0',\n    '1',\n  ];",
+          "owner": "BooleanInput.validator"
+        }
+      ]
+    },
+    {
+      "code": 10208,
+      "key": "input_error_jsonkey",
+      "member": "jsonkey",
+      "msg": "JSON input is missing the required keys: {jsonkey}.",
+      "desc": "JSON input lacks required keys; {jsonkey} is the comma-joined list of required key names.",
+      "paramExamples": {
+        "jsonkey": "key1, key2"
+      },
+      "callSites": [
+        {
+          "file": "lib/i10n/messages_en_US.dart",
+          "line": 26,
+          "owner": "MessageLookup.m1"
+        },
+        {
+          "file": "lib/i10n/messages_zh_CN.dart",
+          "line": 26,
+          "owner": "MessageLookup.m1"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 91,
+          "context": "if (jsonkey case List<String> jsonkey_) {\n    final jdat = jsonDecode(text) as Map<String, dynamic>;\n    final jkey = jdat.keys;\n    var notexistkey = false;\n    for (var key_ in jsonkey_) {\n      if (!jkey.contains(key_)) {\n        notexistkey = true;\n        break;\n      }\n    }\n    if (notexistkey) {\n      return InputError.jsonkey;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 102,
+          "context": "return InputError.jsonkey;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 161,
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 161,
+          "call": "input.jsonkey?.join(',')",
+          "context": "return switch (this) {\n    InputError.maxlength => {'maxlength': input.maxlength ?? 0},\n    InputError.minlength => {'minlength': input.minlength ?? 0},\n    InputError.maxnum => {'maxnum': input.maxnum ?? 0},\n    InputError.minnum => {'minnum': input.minnum ?? 0},\n    InputError.datalist => {'datalist': input.datalist?.join(',') ?? ''},\n    InputError.jsonkey => {'jsonkey': input.jsonkey?.join(',') ?? ''},\n    _ => const {},\n  };",
+          "owner": "args"
+        }
+      ]
+    },
+    {
+      "code": 10209,
+      "key": "input_error_pattern",
+      "member": "pattern",
+      "msg": "Input does not match the required pattern.",
+      "desc": "Input value failed the configured regular expression pattern.",
+      "callSites": [
+        {
+          "file": "example/frmv_example.dart",
+          "line": 8,
+          "call": "RegExp(pattern)",
+          "context": "final regexpEmail = RegExp(pattern);",
+          "owner": "emailInput1"
+        },
+        {
+          "file": "example/frmv_example.dart",
+          "line": 10,
+          "call": "InputText(email, pattern: regexpEmail)",
+          "context": "final inputText = InputText(email, pattern: regexpEmail);",
+          "owner": "emailInput1"
+        },
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 8,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, pattern: regexpEmail);",
+          "owner": "inputEmailRule1"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 136,
+          "context": "if (pattern case RegExp pattern_) {\n    if (!pattern_.hasMatch(text)) {\n      return InputError.pattern;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 138,
+          "context": "return InputError.pattern;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_func.dart",
+          "line": 14,
+          "call": "RegExp(pattern)",
+          "context": "final regexBoolean = RegExp(pattern);",
+          "owner": "isBoolean"
+        },
+        {
+          "file": "lib/src/frmv_func.dart",
+          "line": 32,
+          "call": "RegExp(pattern)",
+          "context": "final regexPassword = RegExp(pattern);",
+          "owner": "isPasswordSecure"
+        }
+      ]
+    },
+    {
+      "code": 10210,
+      "key": "input_error_validation",
+      "member": "validation",
+      "msg": "Input failed the custom validation.",
+      "desc": "Input value was rejected by the custom validation function.",
+      "callSites": [
+        {
+          "file": "example/frmv_example.dart",
+          "line": 27,
+          "call": "InputText(email, validation: isEmail)",
+          "context": "final inputText = InputText(email, validation: isEmail);",
+          "owner": "emailInput2"
+        },
+        {
+          "file": "example/frmv_example_input.dart",
+          "line": 20,
+          "call": "InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail)",
+          "context": "return InputText(email,\n  require: true, minlength: 5, maxlength: 255, validation: isEmail);",
+          "owner": "inputEmailRule2"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 141,
+          "context": "if (validation case bool Function(String) validation_) {\n    if (!validation_(text)) {\n      return InputError.validation;\n    }\n  }",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_base.dart",
+          "line": 143,
+          "context": "return InputError.validation;",
+          "owner": "InputText.validity"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 183,
+          "context": "value.validation = sv_.isEmail;",
+          "owner": "EmailInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 203,
+          "context": "value.validation = isPasswordSecure;",
+          "owner": "PasswordInput.validator"
+        },
+        {
+          "file": "lib/src/frmv_input.dart",
+          "line": 219,
+          "context": "value.validation = sv_.isURL;",
+          "owner": "UrlInput.validator"
+        }
+      ]
+    }
+  ]
+}

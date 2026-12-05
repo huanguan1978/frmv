@@ -1,0 +1,15 @@
+{
+  "@@locale": "ja_JP",
+
+  "input_error_invalid": "入力値が無効です。",
+  "input_error_empty": "この項目は必須です。",
+  "input_error_none": "エラーはありません。",
+  "input_error_maxlength": "入力が最大長 {maxlength} 文字を超えています。",
+  "input_error_minlength": "入力が最小長 {minlength} 文字に満たありません。",
+  "input_error_maxnum": "入力は {maxnum} 以下である必要があります。",
+  "input_error_minnum": "入力は {minnum} 以上である必要があります。",
+  "input_error_datalist": "入力は許可された値のいずれかである必要があります：{datalist}。",
+  "input_error_jsonkey": "JSON 入力に必須キーがありません：{jsonkey}。",
+  "input_error_pattern": "入力が必要なパターンに一致しません。",
+  "input_error_validation": "入力がカスタム検証に失敗しました。"
+}

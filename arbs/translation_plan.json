@@ -1,0 +1,18 @@
+{
+  "baseline": "arbs/intl_messages.arb",
+  "baselineLocale": "en_US",
+  "targets": ["zh_TW", "de_DE", "es_ES", "es_419", "fr_FR", "ja_JP", "ko_KR", "pt_BR", "ru_RU"],
+  "entries": [
+    { "code": 10200, "member": "invalid", "key": "input_error_invalid", "msg": "Invalid input value.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns (lib/src/frmv_base.dart); consumed via InputErrorExtension.intl/intlLocale -> ME.tr (developer-designated indirect)" },
+    { "code": 10201, "member": "empty", "key": "input_error_empty", "msg": "This field is required.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10202, "member": "none", "key": "input_error_none", "msg": "No error.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10203, "member": "maxlength", "key": "input_error_maxlength", "msg": "Input exceeds the maximum length of {maxlength} characters.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10204, "member": "minlength", "key": "input_error_minlength", "msg": "Input is shorter than the minimum length of {minlength} characters.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10205, "member": "maxnum", "key": "input_error_maxnum", "msg": "Input must be at most {maxnum}.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10206, "member": "minnum", "key": "input_error_minnum", "msg": "Input must be at least {minnum}.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10207, "member": "datalist", "key": "input_error_datalist", "msg": "Input must be one of the allowed values: {datalist}.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10208, "member": "jsonkey", "key": "input_error_jsonkey", "msg": "JSON input is missing the required keys: {jsonkey}.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10209, "member": "pattern", "key": "input_error_pattern", "msg": "Input does not match the required pattern.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" },
+    { "code": 10210, "member": "validation", "key": "input_error_validation", "msg": "Input failed the custom validation.", "domain": "form_validation", "lifecycle": "cd", "batch": "cd-01", "status": "done", "evidence": "InputText.validity returns; consumed via intl/intlLocale (developer-designated indirect)" }
+  ]
+}

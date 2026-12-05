@@ -1,11 +1,11 @@
 import 'package:frmv/frmv.dart';
-
-import 'package:intl/intl.dart';
+import 'package:frmv/formz.dart' as formz;
+import 'package:frmv/intl.dart' as intl;
 import 'package:frmv/i10n/messages_all.dart';
 
 void mainExampleFormValidator1() {
   final submitData = {'email': 'abc@abc.com', 'password': 'aB@12345'};
-  Map<String, FormzInput> inputValidator = {};
+  Map<String, formz.FormzInput> inputValidator = {};
   if (submitData case {'email': String email_, 'password': String password_}) {
     inputValidator['email'] = EmailInput.dirty(InputText(email_));
     inputValidator['password'] = PasswordInput.dirty(InputText(password_));
@@ -19,7 +19,7 @@ void mainExampleFormValidator1() {
 
 void mainExampleFormValidator2() {
   final submitData = {'email': 'abc#abc.com', 'password': 'aB@12345'};
-  Map<String, FormzInput> inputValidator = {};
+  Map<String, formz.FormzInput> inputValidator = {};
   if (submitData case {'email': String email_, 'password': String password_}) {
     inputValidator['email'] = EmailInput.dirty(InputText(email_));
     print(
@@ -34,12 +34,12 @@ void mainExampleFormValidator2() {
   print('isValid:${formValidator.isValid}');
   print('formData:${formValidator.formData}');
   print('formError:${formValidator.formError}');
-  print('formIntlError:${formValidator.formIntlError}');
+  print('formIntlError:${formValidator.formIntlError()}');
 }
 
 void mainExampleFormValidator3() {
   final submitData = {'email': 'crown.hg@gmail.com', 'action': 'forgot'};
-  Map<String, FormzInput> inputValidator = {};
+  Map<String, formz.FormzInput> inputValidator = {};
   if (submitData case {'email': String email_, 'action': String action_}) {
     inputValidator['email'] = EmailInput.dirty(InputText(email_));
     print(
@@ -57,12 +57,12 @@ void mainExampleFormValidator3() {
   print('isNotValid:${formValidator.isNotValid}');
   print('formData:${formValidator.formData}');
   print('formError:${formValidator.formError}');
-  print('formIntlError:${formValidator.formIntlError}');
+  print('formIntlError:${formValidator.formIntlError()}');
 }
 
 void mainIntl() {
-  Intl.defaultLocale = 'zh_CN';
-  initializeMessages(Intl.defaultLocale).then((intl) {
+  intl.Intl.defaultLocale = 'zh_CN';
+  initializeMessages(intl.Intl.defaultLocale).then((intl) {
     mainExampleFormValidator2();
   });
 }

@@ -1,95 +1,94 @@
 {
   "@@locale": "en_US",
-  "@@last_modified": "2024-02-02T11:34:06.485110",
-  "intlInputTypeName": "{inputTypeName,select, text{input text}password{input password}email{input email}url{input url}tel{input tel}boolean{input boolean}integer{input integer}float{input float}float2dp{input Two Decimal Places}float4dp{input Four Decimal Places}date{input date}time{input time}datetime{input datetime}other{input other}}",
-  "@intlInputTypeName": {
-    "description": "intltext inputType",
+  "@@last_modified": "2026-12-05T11:21:00.307640",
+  "input_error_invalid": "Invalid input value.",
+  "@input_error_invalid": {
+    "description": "Input value does not match its declared input type.",
+    "type": "text",
+    "placeholders": {}
+  },
+  "input_error_empty": "This field is required.",
+  "@input_error_empty": {
+    "description": "A required field was left empty.",
+    "type": "text",
+    "placeholders": {}
+  },
+  "input_error_none": "No error.",
+  "@input_error_none": {
+    "description": "No error detected; placeholder for the no-error state.",
+    "type": "text",
+    "placeholders": {}
+  },
+  "input_error_maxlength": "Input exceeds the maximum length of {maxlength} characters.",
+  "@input_error_maxlength": {
+    "description": "Input is longer than the allowed maximum; {maxlength} is the maximum number of characters.",
     "type": "text",
     "placeholders": {
-      "inputTypeName": {}
+      "maxlength": {
+        "example": "10"
+      }
     }
   },
-  "intlInputTextErrorInvalid": "{intlInputTypeName} err:Invalid",
-  "@intlInputTextErrorInvalid": {
+  "input_error_minlength": "Input is shorter than the minimum length of {minlength} characters.",
+  "@input_error_minlength": {
+    "description": "Input is shorter than the required minimum; {minlength} is the minimum number of characters.",
     "type": "text",
     "placeholders": {
-      "intlInputTypeName": {}
+      "minlength": {
+        "example": "3"
+      }
     }
   },
-  "intlInputTextErrorEmpty": "{intlInputTypeName} err:Empty",
-  "@intlInputTextErrorEmpty": {
+  "input_error_maxnum": "Input must be at most {maxnum}.",
+  "@input_error_maxnum": {
+    "description": "Numeric input is greater than the allowed maximum; {maxnum} is the maximum value.",
     "type": "text",
     "placeholders": {
-      "intlInputTypeName": {}
+      "maxnum": {
+        "example": "100"
+      }
     }
   },
-  "intlInputTextErrorNone": "{intlInputTypeName} err:None",
-  "@intlInputTextErrorNone": {
+  "input_error_minnum": "Input must be at least {minnum}.",
+  "@input_error_minnum": {
+    "description": "Numeric input is less than the required minimum; {minnum} is the minimum value.",
     "type": "text",
     "placeholders": {
-      "intlInputTypeName": {}
+      "minnum": {
+        "example": "1"
+      }
     }
   },
-  "intlInputTextErrorMaxLength": "{intlInputTypeName} err:maxlength({maxlength})",
-  "@intlInputTextErrorMaxLength": {
+  "input_error_datalist": "Input must be one of the allowed values: {datalist}.",
+  "@input_error_datalist": {
+    "description": "Input value is not one of the allowed options; {datalist} is the comma-joined list of allowed values.",
     "type": "text",
     "placeholders": {
-      "intlInputTypeName": {},
-      "maxlength": {}
+      "datalist": {
+        "example": "option1, option2"
+      }
     }
   },
-  "intlInputTextErrorMinLength": "{intlInputTypeName} err:minlength({minlength})",
-  "@intlInputTextErrorMinLength": {
+  "input_error_jsonkey": "JSON input is missing the required keys: {jsonkey}.",
+  "@input_error_jsonkey": {
+    "description": "JSON input lacks required keys; {jsonkey} is the comma-joined list of required key names.",
     "type": "text",
     "placeholders": {
-      "intlInputTypeName": {},
-      "minlength": {}
+      "jsonkey": {
+        "example": "key1, key2"
+      }
     }
   },
-  "intlInputTextErrorMaxNum": "{intlInputTypeName} err:maxnum({maxnum})",
-  "@intlInputTextErrorMaxNum": {
+  "input_error_pattern": "Input does not match the required pattern.",
+  "@input_error_pattern": {
+    "description": "Input value failed the configured regular expression pattern.",
     "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {},
-      "maxnum": {}
-    }
+    "placeholders": {}
   },
-  "intlInputTextErrorMinNum": "{intlInputTypeName} err:minnum({minnum})",
-  "@intlInputTextErrorMinNum": {
+  "input_error_validation": "Input failed the custom validation.",
+  "@input_error_validation": {
+    "description": "Input value was rejected by the custom validation function.",
     "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {},
-      "minnum": {}
-    }
-  },
-  "intlInputTextErrorDataList": "{intlInputTypeName} err:indatalist({datalists})",
-  "@intlInputTextErrorDataList": {
-    "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {},
-      "datalists": {}
-    }
-  },
-  "intlInputTextErrorJsonKey": "{intlInputTypeName} err:injsonkey({jsonkeys})",
-  "@intlInputTextErrorJsonKey": {
-    "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {},
-      "jsonkeys": {}
-    }
-  },
-"intlInputTextErrorPattern": "{intlInputTypeName} err:pattern not match",
-  "@intlInputTextErrorPattern": {
-    "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {}
-    }
-  },
-  "intlInputTextErrorValidation": "{intlInputTypeName} err:validation failure",
-  "@intlInputTextErrorValidation": {
-    "type": "text",
-    "placeholders": {
-      "intlInputTypeName": {}
-    }
+    "placeholders": {}
   }
 }

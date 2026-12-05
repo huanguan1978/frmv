@@ -1,0 +1,15 @@
+{
+  "@@locale": "zh_TW",
+
+  "input_error_invalid": "輸入值無效。",
+  "input_error_empty": "此欄位為必填。",
+  "input_error_none": "無錯誤。",
+  "input_error_maxlength": "輸入超過最大長度 {maxlength} 個字元。",
+  "input_error_minlength": "輸入短於最小長度 {minlength} 個字元。",
+  "input_error_maxnum": "輸入不得超過 {maxnum}。",
+  "input_error_minnum": "輸入不得少於 {minnum}。",
+  "input_error_datalist": "輸入必須是以下允許的值之一：{datalist}。",
+  "input_error_jsonkey": "JSON 輸入缺少必要的鍵名：{jsonkey}。",
+  "input_error_pattern": "輸入不符合所需的模式。",
+  "input_error_validation": "輸入未通過自訂驗證。"
+}

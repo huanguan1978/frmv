@@ -1,0 +1,17 @@
+{
+  "locale": "fr_FR",
+  "terms": {
+    "input": "saisie",
+    "field": "champ",
+    "required": "obligatoire",
+    "maximum length": "longueur maximale",
+    "minimum length": "longueur minimale",
+    "characters": "caractères",
+    "allowed values": "valeurs autorisées",
+    "required keys": "clés requises",
+    "pattern": "modèle",
+    "custom validation": "validation personnalisée"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Impersonal phrasing", "French typography: non-breaking space before : and !", "Sentence case with trailing period"]
+}

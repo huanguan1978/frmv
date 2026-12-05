@@ -1,0 +1,15 @@
+{
+  "@@locale": "es_419",
+
+  "input_error_invalid": "El valor ingresado no es válido.",
+  "input_error_empty": "Este campo es obligatorio.",
+  "input_error_none": "Sin error.",
+  "input_error_maxlength": "El valor ingresado supera la longitud máxima de {maxlength} caracteres.",
+  "input_error_minlength": "El valor ingresado es menor que la longitud mínima de {minlength} caracteres.",
+  "input_error_maxnum": "El valor ingresado debe ser como máximo {maxnum}.",
+  "input_error_minnum": "El valor ingresado debe ser al menos {minnum}.",
+  "input_error_datalist": "El valor ingresado debe ser uno de los valores permitidos: {datalist}.",
+  "input_error_jsonkey": "La entrada JSON no contiene las claves obligatorias: {jsonkey}.",
+  "input_error_pattern": "El valor ingresado no coincide con el patrón requerido.",
+  "input_error_validation": "El valor ingresado no pasó la validación personalizada."
+}

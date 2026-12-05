@@ -1,0 +1,17 @@
+{
+  "locale": "es_ES",
+  "terms": {
+    "input": "valor introducido",
+    "field": "campo",
+    "required": "obligatorio",
+    "maximum length": "longitud máxima",
+    "minimum length": "longitud mínima",
+    "characters": "caracteres",
+    "allowed values": "valores permitidos",
+    "required keys": "claves obligatorias",
+    "pattern": "patrón",
+    "custom validation": "validación personalizada"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["Neutral formal tone, no personal address", "Sentence case with trailing period", "Placeholders {xx} stay untouched"]
+}

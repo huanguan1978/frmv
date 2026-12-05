@@ -1,0 +1,17 @@
+{
+  "locale": "ko_KR",
+  "terms": {
+    "input": "입력",
+    "field": "필드",
+    "required": "필수",
+    "maximum length": "최대 길이",
+    "minimum length": "최소 길이",
+    "characters": "자",
+    "allowed values": "허용된 값",
+    "required keys": "필수 키",
+    "pattern": "패턴",
+    "custom validation": "사용자 지정 유효성 검사"
+  },
+  "noTranslate": ["JSON"],
+  "style": ["합니다체 (formal polite)", "Trailing .", "Placeholders {xx} stay untouched"]
+}

@@ -1,14 +1,13 @@
 import 'dart:convert' show htmlEscape, jsonDecode;
 import 'dart:math' show Random;
 
-// ignore: depend_on_referenced_packages
 import 'package:intl/intl.dart';
-
 import 'package:formz/formz.dart';
 import 'package:string_validator/string_validator.dart' as sv_;
+import 'package:basic_message/basic_message.dart';
 
-export 'package:formz/formz.dart'
-    show FormzInput, FormzMixin, FormzSubmissionStatus;
+part 'message/definition.dart';
+part 'message/provider.dart';
 
 part 'src/frmv_base.dart';
 part 'src/frmv_func.dart';

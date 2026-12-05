@@ -1,0 +1,15 @@
+{
+  "@@locale": "fr_FR",
+
+  "input_error_invalid": "La valeur saisie n'est pas valide.",
+  "input_error_empty": "Ce champ est obligatoire.",
+  "input_error_none": "Aucune erreur.",
+  "input_error_maxlength": "La saisie dépasse la longueur maximale de {maxlength} caractères.",
+  "input_error_minlength": "La saisie est plus courte que la longueur minimale de {minlength} caractères.",
+  "input_error_maxnum": "La saisie doit être au plus {maxnum}.",
+  "input_error_minnum": "La saisie doit être au moins {minnum}.",
+  "input_error_datalist": "La saisie doit être l'une des valeurs autorisées : {datalist}.",
+  "input_error_jsonkey": "La saisie JSON ne contient pas les clés requises : {jsonkey}.",
+  "input_error_pattern": "La saisie ne correspond pas au modèle requis.",
+  "input_error_validation": "La saisie n'a pas passé la validation personnalisée."
+}
