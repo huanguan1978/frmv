@@ -1,18 +1,22 @@
 name: frmv
-description: Form Validator
+description: >-
+  Customizable pure-Dart form validation: HTML5-style input rules, built-in
+  presets, formz-based form state, and error messages localized in 11
+  languages.
 version: 0.1.0
 repository: https://github.com/huanguan1978/frmv
 
 topics:
   - form
+  - form-validation
   - validation
-  - validator
-  - validation-form
+  - localization
+  - formz
 
 environment:
   sdk: '>=3.5.0 <4.0.0'
 
-publish_to: none
+# publish_to: none
 
 # Add regular dependencies here.
 dependencies:
@@ -20,9 +24,9 @@ dependencies:
   intl: ^0.20.2
   string_validator: ^1.2.0
 
-  # basic_message: ^1.0.4
-  basic_message: 
-    path: ../../messages/packages/basic_message/
+  basic_message: ^1.2.0
+  # basic_message: 
+  #   path: ../../messages/packages/basic_message/
 
 dev_dependencies:
   intl_translation: ^0.21.0
